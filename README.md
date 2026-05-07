@@ -58,7 +58,7 @@ The repository is divided into two main folders:
 ### 1. Database Setup
 Ensure you have a local MySQL server running. The backend is configured to automatically create the database if it doesn't exist.
 - **Default Username**: `root`
-- **Default Password**: `Gowtham@15` (Update this in `backend/src/main/resources/application.yml` if your credentials differ)
+- **Default Password**: `your_password` (Update this in `backend/src/main/resources/application.yml` if your credentials differ)
 
 ### 2. Backend Setup
 Navigate to the backend directory and run the Spring Boot application:
